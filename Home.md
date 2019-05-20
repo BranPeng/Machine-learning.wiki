@@ -37,3 +37,9 @@ Welcome to the Machine-learning wiki!
 [caffe](https://github.com/BVLC/caffe)
 
 [Caffe：一个深度学习框架](http://hao.jobbole.com/caffe/?utm_source=blog.jobbole.com&utm_medium=sidebar-resources)
+
+### [阿里技术](https://yq.aliyun.com/teams/111?spm=a2c4e.11153940.0.0.63acfd45YbEbjI)
+
+[阿里开源！轻量级深度学习端侧推理引擎 MNN](https://yq.aliyun.com/articles/701405?spm=a2c4e.11153959.teamhomeleft.54.137759b2CYG1xn)
+
+[蚂蚁金服开源的机器学习工具 SQLFlow，有何特别之处？](https://yq.aliyun.com/articles/701571?spm=a2c4e.11153959.teamhomeleft.49.137759b2CYG1xn)
