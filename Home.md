@@ -3,3 +3,26 @@ Welcome to the Machine-learning wiki!
 ### [TensorFlow](https://tensorflow.google.cn/lite)
 
 [TensorFlow中文社区](http://www.tensorfly.cn/tfdoc/get_started/os_setup.html)
+
+
+
+### XGBoost
+
+[XGBoost——机器学习（理论+图解+安装方法+python代码）](https://blog.csdn.net/huacha__/article/details/81029680)
+
+
+
+
+### [PyTorch](https://pytorch.org/)
+
+[PyTorch中文手册](https://github.com/zergtant/pytorch-handbook)
+
+[PyTorch中文文档](https://pytorch-cn.readthedocs.io/zh/latest/)
+
+
+### [SQLFlow](https://sql-machine-learning.github.io/)
+
+[SQLflow:基于python开发的分布式机器学习平台, 支持通过写sql的方式,运行spark, 机器学习算法, 爬虫](https://www.jianshu.com/p/05bb4226afe1)
+
+[蚂蚁金服开源 SQLFlow，训练模型像 SQL 一样简单](https://www.jianshu.com/p/73bb40299812)
+
